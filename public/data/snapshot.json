@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-08-16T23:03:53.800Z",
+  "mode": "in-sample-watchlist",
+  "screenedWallets": 20,
+  "eligibleWallets": 20,
+  "closedPositions": 946,
+  "negativeWallets": 6,
+  "wallets": [
+    {
+      "id": "AA-A0B12B",
+      "positions": 50,
+      "observedRoi": -0.14557731845380498,
+      "antiScore": 0.10398379889557499,
+      "winRate": 0.66,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-E4CF7E",
+      "positions": 50,
+      "observedRoi": -0.10723734552775135,
+      "antiScore": 0.07659810394839382,
+      "winRate": 0.42,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-B410C9",
+      "positions": 50,
+      "observedRoi": -0.09986455108486397,
+      "antiScore": 0.07133182220347427,
+      "winRate": 0.2,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-92152F",
+      "positions": 50,
+      "observedRoi": -0.0354109210815081,
+      "antiScore": 0.02529351505822007,
+      "winRate": 0.64,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-A21DD8",
+      "positions": 50,
+      "observedRoi": -0.03305427078422679,
+      "antiScore": 0.023610193417304852,
+      "winRate": 0.62,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-77F050",
+      "positions": 50,
+      "observedRoi": -0.02222168285181865,
+      "antiScore": 0.015872630608441893,
+      "winRate": 0.46,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-A4559D",
+      "positions": 50,
+      "observedRoi": 0.01690941963738745,
+      "antiScore": -0.012078156883848178,
+      "winRate": 0.62,
+      "confidence": "medium"
+    },
+    {
+      "id": "AA-9D65BF",
+      "positions": 50,
+      "observedRoi": 0.021383045022033226,
+      "antiScore": -0.01527360358716659,
+      "winRate": 0.56,
+      "confidence": "medium"
+    }
+  ],
+  "signals": [
+    {
+      "walletId": "AA-92152F",
+      "side": "BUY",
+      "outcome": "Down",
+      "price": 0.01,
+      "size": 187,
+      "title": "Bitcoin Up or Down - August 16, 7:00PM-7:05PM ET"
+    },
+    {
+      "walletId": "AA-B410C9",
+      "side": "SELL",
+      "outcome": "Yes",
+      "price": 0.54,
+      "size": 20,
+      "title": "Will the highest temperature in London be 26°C on August 17?"
+    },
+    {
+      "walletId": "AA-A0B12B",
+      "side": "BUY",
+      "outcome": "Anna Blinkova",
+      "price": 0.2999999343,
+      "size": 9.133332,
+      "title": "Cincinnati Open: Anna Blinkova vs Ekaterina Alexandrova"
+    },
+    {
+      "walletId": "AA-77F050",
+      "side": "SELL",
+      "outcome": "No",
+      "price": 0.54,
+      "size": 185.18,
+      "title": "Will SC Corinthians Paulista win on 2026-08-16?"
+    },
+    {
+      "walletId": "AA-E4CF7E",
+      "side": "SELL",
+      "outcome": "Down",
+      "price": 0.51,
+      "size": 3.12,
+      "title": "BNB Up or Down - August 16, 7:00PM-7:05PM ET"
+    },
+    {
+      "walletId": "AA-A21DD8",
+      "side": "BUY",
+      "outcome": "Down",
+      "price": 0.01,
+      "size": 101,
+      "title": "Solana Up or Down - August 16, 7:00PM-7:05PM ET"
+    }
+  ],
+  "note": "Ranks use each wallet's most recent 50 closed positions and remain descriptive and in-sample. Anti-score is the negative of reliability-shrunk observed ROI, not a forecast."
+}
