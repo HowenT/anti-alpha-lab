@@ -2,6 +2,10 @@
 
 > Can the internet's worst traders become a quant factor?
 
+[![Anti-Alpha Lab social poster](public/og.png)](https://anti-alpha-lab.tonghowen.chatgpt.site)
+
+**[Open the live experiment](https://anti-alpha-lab.tonghowen.chatgpt.site)** · Paper only · Public data · No alpha claim yet
+
 Anti-Alpha Lab is an open-source, live paper-trading research project built
 from public prediction-market transactions. It looks for wallets with
 historically negative, reliability-adjusted returns and tests whether their

@@ -13,7 +13,7 @@ export default function Home() {
           <a href="#method">Method</a>
           <a href="#about">About</a>
         </div>
-        <a className="nav-pill" href="https://github.com/HowenT" target="_blank" rel="noreferrer">
+        <a className="nav-pill" href="https://github.com/HowenT/anti-alpha-lab" target="_blank" rel="noreferrer">
           OPEN SOURCE ↗
         </a>
       </nav>
@@ -111,7 +111,7 @@ export default function Home() {
             strangers to attack the result.
           </p>
           <div className="social-links">
-            <a href="https://github.com/HowenT" target="_blank" rel="noreferrer">GITHUB ↗</a>
+            <a href="https://github.com/HowenT/anti-alpha-lab" target="_blank" rel="noreferrer">PROJECT GITHUB ↗</a>
             <a href="https://linkedin.com/in/howentong" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
           </div>
         </div>
